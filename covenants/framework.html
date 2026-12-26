@@ -5,9 +5,94 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Covenant Framework &middot; Particular History</title>
 <link rel="stylesheet" href="../styles.css">
+<style>
+  /* Page-specific layout: left sidebar + article. Self-contained so styles.css is untouched. */
+  .wrap.wide { max-width: 1000px; }
+
+  .framework-layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .framework-side {
+    position: sticky;
+    top: 1rem;
+    border: 1px solid var(--gold-dim);
+    border-radius: 8px;
+    padding: 1.1rem 1.1rem 0.6rem;
+  }
+  .framework-side-title {
+    font-family: 'IBM Plex Mono', monospace;
+    font-size: 0.66rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.8rem;
+  }
+  .framework-side a {
+    display: block;
+    text-decoration: none;
+    padding: 0.7rem 0;
+    border-top: 1px solid var(--teal-dim);
+  }
+  .framework-side a:first-of-type { border-top: none; padding-top: 0; }
+  .framework-side .side-name {
+    display: block;
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: var(--parchment);
+  }
+  .framework-side .side-desc {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--parchment-dim);
+    margin-top: 0.15rem;
+    line-height: 1.45;
+  }
+  .framework-side a:hover .side-name,
+  .framework-side a:focus-visible .side-name { color: var(--gold); }
+  .framework-side a:focus-visible { outline: none; }
+
+  .framework-article p {
+    font-size: 1.02rem;
+    line-height: 1.8;
+    margin: 0 0 1.25rem;
+  }
+
+  .covenant-section { margin-top: 3rem; scroll-margin-top: 1rem; }
+  .covenant-section h2 { margin: 0 0 0.5rem; }
+  .covenant-section .covenant-summary {
+    color: var(--parchment-dim);
+    margin: 0 0 1.2rem;
+  }
+
+  /* Phone: sidebar becomes a three-tab strip above the article. */
+  @media (max-width: 760px) {
+    .framework-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+    .framework-side {
+      position: static;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0.5rem;
+      padding: 0.8rem;
+    }
+    .framework-side-title { grid-column: 1 / -1; margin-bottom: 0.2rem; }
+    .framework-side a, .framework-side a:first-of-type {
+      border: 1px solid var(--teal-dim);
+      border-radius: 6px;
+      padding: 0.6rem 0.4rem;
+      text-align: center;
+    }
+    .framework-side .side-name { font-size: 0.95rem; line-height: 1.2; }
+    .framework-side .side-desc { display: none; }
+  }
+</style>
 </head>
 <body>
-<div class="wrap">
+<div class="wrap wide">
   <div class="brand"><a href="../index.html">Particular History</a></div>
   <nav class="site-nav">
     <a href="../index.html">Home</a>
@@ -20,48 +105,87 @@
   <header class="page-head">
     <div class="eyebrow">The theological framework</div>
     <h1>The Covenant Framework</h1>
-    <p>Three covenants organize how Scripture's covenants are understood theologically: an eternal covenant among the persons of the Trinity, and two historical covenants &mdash; works and grace &mdash; through which God relates to mankind.</p>
   </header>
 
-  <div class="field plain">
-    <span class="field-label">Covenant of Redemption</span>
-    <div class="field-body">The eternal agreement between the Father and the Son to accomplish the redemption of a people.</div>
-  </div>
-  <div class="resource-list" style="margin-bottom:2.5rem;">
-    <a class="resource-item" href="#">
-      <span class="resource-meta">Article &middot; placeholder</span>
-      <span class="resource-title">Add an article on the Covenant of Redemption</span>
-      <span class="resource-desc">Replace this placeholder with a real resource link.</span>
-    </a>
+  <div class="framework-layout">
+
+    <aside class="framework-side" aria-label="The three covenants">
+      <div class="framework-side-title">The Three Covenants</div>
+      <a href="#covenant-redemption">
+        <span class="side-name">Covenant of Redemption</span>
+        <span class="side-desc">The eternal agreement between the Father and the Son to redeem a people.</span>
+      </a>
+      <a href="#covenant-works">
+        <span class="side-name">Covenant of Works</span>
+        <span class="side-desc">God's covenant with Adam, promising life on condition of perfect obedience.</span>
+      </a>
+      <a href="#covenant-grace">
+        <span class="side-name">Covenant of Grace</span>
+        <span class="side-desc">God's covenant to save sinners through faith in Christ.</span>
+      </a>
+    </aside>
+
+    <main class="framework-article">
+      <p>All of the best stories are driven by the same two things: time and relationships. Time makes a story possible. With time, people and things can do things like learn, grow, and accomplish a task. Facts could exist without a time, but a story never could. Consider the classic opening line, &ldquo;Once upon a&hellip;&rdquo; what comes next? &ldquo;Time.&rdquo;</p>
+
+      <p>If time makes a story possible, relationships make a story significant. Relationships are where things like love, faithfulness, friends, enemies, and saviors happen. Everything that makes stories worth telling involves a relationship.</p>
+
+      <p>Covenants share each of these features. A covenant is an agreement between two or more parties containing terms, blessings, and curses.</p>
+
+      <p>The terms define the relationship. They tell us who each of the parties are in relation to one another, and what each owes the other.</p>
+
+      <p>This relationship is worked out through time in acts of faithfulness or unfaithfulness. Because covenants also include blessings and curses, they have a destination: an appointed end toward which the relationship is directed.</p>
+
+      <p>When the terms are broken and the curses are realized, we call the story a tragedy. When they are kept and the blessings are received, we call it a happy ending. The blessing is the purpose toward which the covenant directs its recipients. Covenants don&rsquo;t simply preserve an existing state of affairs. They provide a way for those who enter into them to advance toward something better. They establish relationships with terms, promises, and consequences that direct their recipients toward an appointed good.</p>
+
+      <p>This tells us something important about the world we inhabit. Reality isn&rsquo;t merely a collection of facts. We exist in relationships, under obligations, and with purposes. We experience love, belonging, faithfulness, and progress. These are not incidental additions to reality; they are part of what it means to be human.</p>
+
+      <p>Many covenants are described in the Bible. Some are named, and others simply meet the definition, whether or not the term is used. The Bible is best understood as a story of covenants, and the shape of this story becomes clearer when we understand three overarching covenants: the Covenant of Works, the Covenant of Grace, and the Covenant of Redemption.</p>
+
+      <p>Together, these explain God&rsquo;s purpose for humanity, why the world we inhabit is marked by both sin and grace, and how God brings his people to their appointed end through Jesus Christ.</p>
+
+      <section class="covenant-section" id="covenant-redemption">
+        <h2>Covenant of Redemption</h2>
+        <p class="covenant-summary">The eternal agreement between the Father and the Son to accomplish the redemption of a people.</p>
+        <div class="resource-list">
+          <a class="resource-item" href="#">
+            <span class="resource-meta">Article &middot; placeholder</span>
+            <span class="resource-title">Add an article on the Covenant of Redemption</span>
+            <span class="resource-desc">Replace this placeholder with a real resource link.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="covenant-section" id="covenant-works">
+        <h2>Covenant of Works</h2>
+        <p class="covenant-summary">God's covenant with Adam in the garden, promising life on condition of perfect obedience.</p>
+        <div class="resource-list">
+          <a class="resource-item" href="#">
+            <span class="resource-meta">Article &middot; placeholder</span>
+            <span class="resource-title">Add an article on the Covenant of Works</span>
+            <span class="resource-desc">Replace this placeholder with a real resource link.</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="covenant-section" id="covenant-grace">
+        <h2>Covenant of Grace</h2>
+        <p class="covenant-summary">God's covenant to save sinners through faith in Christ, revealed progressively after the fall and formally enacted in the New Covenant.</p>
+        <div class="resource-list">
+          <a class="resource-item" href="#">
+            <span class="resource-meta">Article &middot; placeholder</span>
+            <span class="resource-title">Add an article on the Covenant of Grace</span>
+            <span class="resource-desc">Replace this placeholder with a real resource link.</span>
+          </a>
+        </div>
+      </section>
+
+      <p style="margin-top:2.5rem;"><a href="../revelation.html" style="color:var(--gold);">&larr; Back to Revelation</a></p>
+    </main>
+
   </div>
 
-  <div class="field plain">
-    <span class="field-label">Covenant of Works</span>
-    <div class="field-body">God's covenant with Adam in the garden, promising life on condition of perfect obedience.</div>
-  </div>
-  <div class="resource-list" style="margin-bottom:2.5rem;">
-    <a class="resource-item" href="#">
-      <span class="resource-meta">Article &middot; placeholder</span>
-      <span class="resource-title">Add an article on the Covenant of Works</span>
-      <span class="resource-desc">Replace this placeholder with a real resource link.</span>
-    </a>
-  </div>
-
-  <div class="field plain">
-    <span class="field-label">Covenant of Grace</span>
-    <div class="field-body">God's covenant to save sinners through faith in Christ, revealed progressively after the fall and formally enacted in the New Covenant.</div>
-  </div>
-  <div class="resource-list">
-    <a class="resource-item" href="#">
-      <span class="resource-meta">Article &middot; placeholder</span>
-      <span class="resource-title">Add an article on the Covenant of Grace</span>
-      <span class="resource-desc">Replace this placeholder with a real resource link.</span>
-    </a>
-  </div>
-
-  <p style="margin-top:2.5rem;"><a href="../revelation.html" style="color:var(--gold);">&larr; Back to Revelation</a></p>
-
-  <footer class="site-footer">add more resource-item entries above as each section grows</footer>
+  <footer class="site-footer">particular history</footer>
 </div>
 </body>
 </html>
