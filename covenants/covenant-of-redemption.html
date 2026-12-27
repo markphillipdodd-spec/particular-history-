@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Covenant of Redemption &middot; Particular History</title>
+<link rel="stylesheet" href="../styles.css">
+<style>
+  /* Page-specific layout: left sidebar + article. Self-contained so styles.css is untouched. */
+  .wrap.wide { max-width: 1000px; }
+  .framework-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 2.5rem; align-items: start; }
+  .framework-side { position: sticky; top: 1rem; border: 1px solid var(--gold-dim); border-radius: 8px; padding: 1.1rem 1.1rem 0.6rem; }
+  .framework-side-title { font-family: 'IBM Plex Mono', monospace; font-size: 0.66rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; }
+  .framework-side a { display: block; text-decoration: none; padding: 0.7rem 0; border-top: 1px solid var(--teal-dim); }
+  .framework-side a:first-of-type { border-top: none; padding-top: 0; }
+  .framework-side .side-name { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.1rem; color: var(--parchment); }
+  .framework-side .side-desc { display: block; font-size: 0.8rem; color: var(--parchment-dim); margin-top: 0.15rem; line-height: 1.45; }
+  .framework-side a:hover .side-name, .framework-side a:focus-visible .side-name, .framework-side a.current .side-name { color: var(--gold); }
+  .framework-side a:focus-visible { outline: none; }
+  .framework-article p { font-size: 1.02rem; line-height: 1.8; margin: 0 0 1.25rem; }
+  .framework-article .covenant-summary { color: var(--parchment-dim); font-size: 1.05rem; }
+  .framework-article h2.resources-heading { margin-top: 2.5rem; }
+  @media (max-width: 760px) {
+    .framework-layout { grid-template-columns: 1fr; gap: 1.5rem; }
+    .framework-side { position: static; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; padding: 0.8rem; }
+    .framework-side-title { grid-column: 1 / -1; margin-bottom: 0.2rem; }
+    .framework-side a, .framework-side a:first-of-type { border: 1px solid var(--teal-dim); border-radius: 6px; padding: 0.6rem 0.4rem; text-align: center; }
+    .framework-side a.current { border-color: var(--gold); }
+    .framework-side .side-name { font-size: 0.95rem; line-height: 1.2; }
+    .framework-side .side-desc { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap wide">
+  <div class="brand"><a href="../index.html">Particular History</a></div>
+  <nav class="site-nav">
+    <a href="../index.html">Home</a>
+    <a href="../church.html">Church Timeline</a>
+    <a href="../revelation.html">Revelation</a>
+    <a href="../compare.html">Compare Creeds</a>
+    <a href="../circles.html">Family Map</a>
+  </nav>
+
+  <header class="page-head">
+    <div class="eyebrow">The Covenant Framework</div>
+    <h1>Covenant of Redemption</h1>
+  </header>
+
+  <div class="framework-layout">
+
+    <aside class="framework-side" aria-label="The three covenants">
+      <div class="framework-side-title">The Three Covenants</div>
+      <a href="covenant-of-redemption.html" class="current" aria-current="page">
+        <span class="side-name">Covenant of Redemption</span>
+        <span class="side-desc">The eternal agreement between the Father and the Son to redeem a people.</span>
+      </a>
+      <a href="covenant-of-works.html">
+        <span class="side-name">Covenant of Works</span>
+        <span class="side-desc">God's covenant with Adam, promising life on condition of perfect obedience.</span>
+      </a>
+      <a href="covenant-of-grace.html">
+        <span class="side-name">Covenant of Grace</span>
+        <span class="side-desc">God's covenant to save sinners through faith in Christ.</span>
+      </a>
+    </aside>
+
+    <main class="framework-article">
+      <p class="covenant-summary">The eternal agreement between the Father and the Son to accomplish the redemption of a people.</p>
+
+      <h2 class="resources-heading">Further Resources</h2>
+      <div class="resource-list">
+        <a class="resource-item" href="#">
+          <span class="resource-meta">Article &middot; placeholder</span>
+          <span class="resource-title">Add an article on the Covenant of Redemption</span>
+          <span class="resource-desc">Replace this placeholder with a real resource link.</span>
+        </a>
+      </div>
+
+      <p style="margin-top:2.5rem;"><a href="framework.html" style="color:var(--gold);">&larr; Back to the Covenant Framework</a></p>
+    </main>
+
+  </div>
+
+  <footer class="site-footer">particular history</footer>
+</div>
+</body>
+</html>
