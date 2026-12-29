@@ -26,6 +26,14 @@
       {
         name: "Covenant of Redemption",
         href: "../covenants/covenant-of-redemption.html"
+      },
+       {
+        name: "Covenant of Works",
+        href: "../covenants/adamic.html"
+      },
+       {
+        name: "Covenant of grace",
+        href: "../covenants/new-covenant.html"
       }
     ]
   };
