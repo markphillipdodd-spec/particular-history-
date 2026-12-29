@@ -21,13 +21,14 @@
     "texts/second-london-confession-1689": [
       {
         name: "The Covenant Framework",
-        href: "../covenants/framework.html",
+        href: "../covenants/framework.html"
       },
       {
         name: "Covenant of Redemption",
-        href: "../covenants/covenant-of-redemption.html",
+        href: "../covenants/covenant-of-redemption.html"
       }
     ]
+  };
 
     // Template for another page:
     // , "texts/westminster-confession-1646": [
