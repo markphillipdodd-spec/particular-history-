@@ -20,9 +20,12 @@
   var CONCEPTS = {
     "texts/second-london-confession-1689": [
       {
+        name: "The Covenant Framework",
+        href: "../covenants/framework.html",
+      },
+      {
         name: "Covenant of Redemption",
         href: "../covenants/covenant-of-redemption.html",
-        desc: "The eternal agreement between the Father and the Son to redeem a people."
       }
     ]
 
