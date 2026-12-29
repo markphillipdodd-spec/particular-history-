@@ -29,12 +29,6 @@
       }
     ]
   };
-
-    // Template for another page:
-    // , "texts/westminster-confession-1646": [
-    //   { name: "Covenant of Works", href: "../covenants/covenant-of-works.html", desc: "One-line description." }
-    // ]
-  };
   // =================== END EDIT AREA ===================
 
   function pageKey() {
@@ -83,7 +77,10 @@
     var t = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (!t) return;
     var d = t.closest("details");
-    while (d) { d.open = true; d = d.parentElement ? d.parentElement.closest("details") : null; }
+    while (d) {
+      d.open = true;
+      d = d.parentElement ? d.parentElement.closest("details") : null;
+    }
     t.scrollIntoView();
   }
 
@@ -100,6 +97,7 @@
   var side = make("aside", "concept-side");
   side.setAttribute("aria-label", "Interrelated concepts");
   side.appendChild(make("div", "concept-title", "Interrelated Concepts"));
+
   items.forEach(function (it) {
     var a = make("a", "concept-link");
     a.href = it.href;
