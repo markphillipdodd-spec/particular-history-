@@ -730,3 +730,25 @@ footer.site-footer{
   color: var(--parchment-dim);
   letter-spacing: 0.04em;
 }
+
+main a,
+.prose a,
+article a,
+.wrap p a,
+.wrap li a {
+  color: var(--gold);
+  text-decoration: underline;
+  text-decoration-color: var(--gold-dim);
+  text-underline-offset: 3px;
+  transition: color 0.15s ease, text-decoration-color 0.15s ease;
+}
+
+main a:hover,
+.prose a:hover,
+article a:hover,
+.wrap p a:hover,
+.wrap li a:hover {
+  color: var(--parchment);
+  text-decoration-color: var(--gold);
+}
+
