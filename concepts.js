@@ -89,8 +89,9 @@
 
   var wrap = document.querySelector(".wrap");
   var head = wrap && wrap.querySelector(".page-head");
-  var foot = wrap && wrap.querySelector(".site-footer");
-  if (!head || !foot || head.parentNode !== wrap || foot.parentNode !== wrap) return;
+  if (!head || head.parentNode !== wrap) return;
+
+  var foot = wrap.querySelector(".site-footer, footer");
 
   injectStyle();
 
@@ -110,14 +111,21 @@
   var node = head.nextSibling;
   while (node && node !== foot) {
     var next = node.nextSibling;
-    main.appendChild(node);
+    if (node.tagName !== "SCRIPT") {
+      main.appendChild(node);
+    }
     node = next;
   }
 
   var layout = make("div", "concept-layout");
   layout.appendChild(side);
   layout.appendChild(main);
-  wrap.insertBefore(layout, foot);
+
+  if (foot) {
+    wrap.insertBefore(layout, foot);
+  } else {
+    wrap.appendChild(layout);
+  }
   wrap.classList.add("has-concepts");
 
   openHashTarget();
