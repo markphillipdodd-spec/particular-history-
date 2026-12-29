@@ -32,7 +32,7 @@
         href: "../covenants/adamic.html"
       },
        {
-        name: "Covenant of grace",
+        name: "Covenant of Grace",
         href: "../covenants/new-covenant.html"
       }
     ]
