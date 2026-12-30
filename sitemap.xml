@@ -1,61 +1,187 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://sitemaps.org">
-  <!-- Core Layout & Navigation Pages -->
-  <url>
-    <loc>https://particularhistory.com</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://particularhistory.com</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url>
-    <loc>https://particularhistory.com</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://particularhistory.com</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://particularhistory.com</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://particularhistory.com</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Topic Deep Dive Pages (topics/*.html) -->
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-
-  <!-- Full Primary Text Pages (texts/*.html) -->
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://particularhistory.com</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>https://particularhistory.com/</loc>
+<lastmod>2026-12-29T10:22:31-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/church.html</loc>
+<lastmod>2026-12-27T19:07:28-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/circles.html</loc>
+<lastmod>2026-10-09T21:38:57-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/compare.html</loc>
+<lastmod>2026-10-09T21:39:37-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/revelation.html</loc>
+<lastmod>2026-12-29T13:53:30-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/what-is-a-particular-baptist.html</loc>
+<lastmod>2026-09-16T22:36:22-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/abrahamic.html</loc>
+<lastmod>2026-10-09T21:43:35-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/adamic.html</loc>
+<lastmod>2026-12-27T19:41:49-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/covenant-of-grace.html</loc>
+<lastmod>2026-12-27T11:13:24-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/covenant-of-redemption.html</loc>
+<lastmod>2026-12-28T09:07:26-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/covenant-of-works.html</loc>
+<lastmod>2026-12-27T11:23:15-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/creation.html</loc>
+<lastmod>2026-10-09T21:44:11-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/davidic.html</loc>
+<lastmod>2026-10-09T21:44:27-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/framework.html</loc>
+<lastmod>2026-12-29T13:52:40-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/grace.html</loc>
+<lastmod>2026-10-09T21:45:05-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/mosaic.html</loc>
+<lastmod>2026-10-09T21:45:20-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/new-covenant.html</loc>
+<lastmod>2026-10-09T21:45:38-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/noahic.html</loc>
+<lastmod>2026-10-09T21:46:01-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/particular.html</loc>
+<lastmod>2026-10-09T21:46:24-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/covenants/works.html</loc>
+<lastmod>2026-10-09T21:46:41-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/</loc>
+<lastmod>2026-10-09T21:49:14-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/belgic-confession-1561.html</loc>
+<lastmod>2026-10-09T21:47:07-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/canons-of-dort-1618.html</loc>
+<lastmod>2026-10-09T21:47:24-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/chalcedon-451.html</loc>
+<lastmod>2026-10-09T21:47:41-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/compare.html</loc>
+<lastmod>2026-09-27T18:55:36-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/constantinople-381.html</loc>
+<lastmod>2026-10-09T21:48:34-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/constantinople-iii-680.html</loc>
+<lastmod>2026-09-28T10:01:32-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/ephesus-431.html</loc>
+<lastmod>2026-10-09T21:48:52-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/luther-1517.html</loc>
+<lastmod>2026-10-09T21:49:32-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/nicaea-325.html</loc>
+<lastmod>2026-10-09T21:49:51-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/savoy-declaration-1658.html</loc>
+<lastmod>2026-10-09T21:50:08-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/second-london-confession-1689.html</loc>
+<lastmod>2026-12-28T19:46:37-08:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/westminster-confession-1646.html</loc>
+<lastmod>2026-10-09T21:51:41-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/texts/wycliffe-lollards.html</loc>
+<lastmod>2026-10-09T21:52:02-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/belgic-confession-1561.html</loc>
+<lastmod>2026-10-09T21:52:25-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/canons-of-dort-1618.html</loc>
+<lastmod>2026-10-09T21:52:42-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/chalcedon-451.html</loc>
+<lastmod>2026-10-09T21:52:59-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/constantinople-381.html</loc>
+<lastmod>2026-10-09T21:53:16-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/constantinople-iii-680.html</loc>
+<lastmod>2026-10-09T21:53:33-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/ephesus-431.html</loc>
+<lastmod>2026-10-09T21:53:50-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/luther-1517.html</loc>
+<lastmod>2026-10-09T21:54:05-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/nicaea-325.html</loc>
+<lastmod>2026-10-09T21:54:21-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/savoy-declaration-1658.html</loc>
+<lastmod>2026-10-09T21:54:58-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/second-london-confession-1689.html</loc>
+<lastmod>2026-10-09T21:55:23-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/westminster-confession-1646.html</loc>
+<lastmod>2026-10-09T21:55:39-07:00</lastmod>
+</url>
+<url>
+<loc>https://particularhistory.com/topics/wycliffe-lollards.html</loc>
+<lastmod>2026-10-09T21:55:55-07:00</lastmod>
+</url>
 </urlset>
