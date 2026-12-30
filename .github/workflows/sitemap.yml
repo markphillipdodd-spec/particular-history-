@@ -1,0 +1,18 @@
+on: [push]
+permissions:
+  contents: write
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: cicirello/generate-sitemap@v1
+        with:
+          base-url-path: https://particularhistory.com
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add sitemap.xml
+          git diff --cached --quiet || git commit -m "Update map" && git push
