@@ -104,8 +104,8 @@
   injectStyle();
 
   var side = make("aside", "concept-side");
-  side.setAttribute("aria-label", "Interrelated concepts");
-  side.appendChild(make("div", "concept-title", "Interrelated Concepts"));
+  side.setAttribute("aria-label", "Key concepts");
+  side.appendChild(make("div", "concept-title", "Key Concepts"));
 
   items.forEach(function (it) {
     var a = make("a", "concept-link");
